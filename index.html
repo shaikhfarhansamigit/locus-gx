@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Locus GX</title>
+    <meta name="description" content="Locus GX graphing calculator." />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/app.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="app-chrome">
+        <div class="app-brand">
+          <span class="app-mark" aria-hidden="true">L</span>
+          <div>
+            <p class="app-name">Locus GX</p>
+            <p class="app-sub">Graphing calculator</p>
+          </div>
+        </div>
+        <div class="app-actions">
+          <div class="app-zoom" role="group" aria-label="Calculator size">
+            <button type="button" class="app-zoom-btn" id="zoom-out" aria-label="Zoom out">−</button>
+            <span class="app-zoom-level" id="zoom-level">100%</span>
+            <button type="button" class="app-zoom-btn" id="zoom-in" aria-label="Zoom in">+</button>
+          </div>
+          <button type="button" class="app-reset" id="reset-btn">Clear memory</button>
+        </div>
+      </div>
+
+      <main class="stage">
+        <div class="calc-shell" id="calc-shell">
+          <div class="calc-scale" id="calc-scale">
+            <div class="calc" id="calc" tabindex="0">
+              <div class="bezel">
+                <div class="branding">
+                  <div class="wordmark">
+                    <span class="led" aria-hidden="true"></span>
+                    <span>LOCUS</span>
+                  </div>
+                  <div class="model-name">GX</div>
+                </div>
+                <div class="lcd-well">
+                  <div class="lcd" id="lcd">
+                    <div class="status" id="status"></div>
+                    <div class="lcd-stack">
+                      <div class="lcd-body" id="lcd-body"></div>
+                      <canvas id="graph-canvas" width="320" height="240" hidden></canvas>
+                    </div>
+                  </div>
+                </div>
+                <div class="arrows" id="arrows">
+                  <button type="button" data-id="left" aria-label="Left">◀</button>
+                  <button type="button" data-id="up" aria-label="Up">▲</button>
+                  <button type="button" data-id="down" aria-label="Down">▼</button>
+                  <button type="button" data-id="right" aria-label="Right">▶</button>
+                </div>
+              </div>
+              <div class="keypad" id="keypad"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <p class="hint">Click the calculator, then use the keys or your keyboard. Tab is shift. F1–F4 open plot, graph, table, and setup.</p>
+    </div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
